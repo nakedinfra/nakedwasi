@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.svg" alt="NakedWASI logo" width="128" height="128" />
+</p>
+
 # NakedWASI
 
 **Run standard WebAssembly applications directly on NakedInfra without conventional guest operating systems.**

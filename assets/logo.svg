@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="NakedWASI logo">
+  <defs>
+    <linearGradient id="bg_nakedwasi" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D1320"/>
+      <stop offset="100%" stop-color="#141C2E"/>
+    </linearGradient>
+    <linearGradient id="acc_nakedwasi" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+    <radialGradient id="glow_nakedwasi" cx="50%" cy="42%" r="52%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="52" fill="url(#bg_nakedwasi)"/>
+  <rect x="8" y="8" width="240" height="240" rx="52" fill="url(#glow_nakedwasi)"/>
+  <rect x="10" y="10" width="236" height="236" rx="50" fill="none" stroke="url(#acc_nakedwasi)" stroke-opacity="0.45" stroke-width="3"/>
+  <rect x="24" y="24" width="208" height="208" rx="38" fill="none" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1.5"/>
+  <!-- Capability-based WASI halo & sandbox grid -->
+  <rect x="64" y="64" width="128" height="128" rx="28" fill="url(#acc_nakedwasi)" fill-opacity="0.14" stroke="url(#acc_nakedwasi)" stroke-width="8"/>
+  <rect x="86" y="86" width="34" height="34" rx="8" fill="#34D399" fill-opacity="0.85"/>
+  <rect x="136" y="86" width="34" height="34" rx="8" fill="url(#acc_nakedwasi)" fill-opacity="0.35" stroke="#34D399" stroke-width="4"/>
+  <rect x="86" y="136" width="34" height="34" rx="8" fill="url(#acc_nakedwasi)" fill-opacity="0.35" stroke="#34D399" stroke-width="4"/>
+  <rect x="136" y="136" width="34" height="34" rx="8" fill="#FFFFFF" fill-opacity="0.9"/>
+</svg>
